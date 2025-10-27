@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>bahan ajar</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <h3><b>SELAMAT DATANG</b></h3>
+    <form id="login">
+      <input type="email" name="email" placeholder="Email" />
+      <input type="password" name="password" placeholder="Password" />
+      <a href="#" id="forgot-link">lupa password?</a>
+      <button type="submit">masuk</button>
+      <a href="#" id="register-link">belum punya akun?</a>
+    </form>
+
+    <!-- Modal Lupa Password -->
+    <div id="forgot-modal" class="modal">
+      <div class="modal-content">
+        <span class="close" data-modal="forgot-modal">&times;</span>
+        <div class="modal-title">Lupa Password</div>
+        <div class="modal-desc">Masukkan email anda untuk reset password.</div>
+        <input type="email" placeholder="Email" />
+        <button type="button" onclick="closeModal('forgot-modal')">
+          Kirim
+        </button>
+      </div>
+    </div>
+
+    <!-- Modal Daftar -->
+    <div id="register-modal" class="modal">
+      <div class="modal-content">
+        <span class="close" data-modal="register-modal">&times;</span>
+        <div class="modal-title">Daftar Akun Baru</div>
+        <div class="modal-desc">Silakan isi data untuk membuat akun baru.</div>
+        <input type="email" placeholder="Email" />
+        <input type="password" placeholder="Password" />
+        <button type="button" onclick="closeModal('register-modal')">
+          Daftar
+        </button>
+      </div>
+    </div>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

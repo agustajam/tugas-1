@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tracking Pengiriman</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar">
+        <ul>
+          <li><a href="stok.html">Informasi Bahan Ajar</a></li>
+          <li>
+            <a href="dashboard.html" class="active">Dashboard</a>
+          </li>
+          <li class="dropdown">
+            <a href="#">Laporan ▼</a>
+            <ul class="dropdown-content">
+              <li><a href="#">Monitoring Progress DO Bahan Ajar</a></li>
+              <li><a href="stok.html">Rekap Bahan Ajar</a></li>
+            </ul>
+          </li>
+          <li><a href="#">Histori Transaksi Bahan Ajar</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="tracking-page">
+      <h1>Tracking Pengiriman</h1>
+
+      <div class="search-box">
+        <input type="text" id="noDO" placeholder="Masukkan No. DO/Billing" />
+        <button id="btnCari">Cari</button>
+      </div>
+
+      <div id="hasilTracking" class="tracking-result" style="display: none">
+        <div class="card-header">
+          <h2>AGUS TRI YUHARNO</h2>
+          <p>18503984974</p>
+          <span class="date">2021-03-10 • 15:56:02</span>
+          <p class="alamat">
+            KULON PROGO → YOGYAKARTA<br />
+            JALAN WATES
+          </p>
+        </div>
+
+        <h3>Perjalanan Paket</h3>
+        <ul class="timeline">
+          <li>
+            <b>Selesai order di YOGYAKARTA</b><br /><small
+              >2021-03-10 13:56:08</small
+            >
+          </li>
+          <li>Tiba di HUB BANTUL<br /><small>2021-03-08 23:06:04</small></li>
+          <li>
+            Diteruskan ke HUB BANTUL<br /><small>2021-03-08 21:06:05</small>
+          </li>
+          <li>Tiba di HUB JAKARTA<br /><small>2021-03-07 23:04:01</small></li>
+          <li>
+            Permintaan di loket JAKARTA<br /><small>2021-03-07 15:03:08</small>
+          </li>
+        </ul>
+      </div>
+    </main>
+
+    <script src="js/script.js" defer></script>
+  </body>
+</html>
